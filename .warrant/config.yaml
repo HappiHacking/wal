@@ -1,0 +1,10 @@
+# Warrant configuration (AUR-5451, fleet rule 2)
+prefix: AUR
+tasks_dir: .warrant/tasks
+protected_branch: main
+
+server:
+  url: http://backlog.lan.stenmans.org
+  org: stenmans
+  project: aurora
+  token_env: WARRANT_TOKEN
